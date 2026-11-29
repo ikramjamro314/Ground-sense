@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "786272307694",
+    "firebase_url": "https://ground-sense-default-rtdb.firebaseio.com",
+    "project_id": "ground-sense",
+    "storage_bucket": "ground-sense.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:786272307694:android:bdc859c27d9236526666ff",
+        "android_client_info": {
+          "package_name": "com.antigravity.groundsense"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA5sKDpaPpWcULOyrANsN6hxKHk9EDdNPE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

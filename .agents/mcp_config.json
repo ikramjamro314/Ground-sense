@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "typeui": {
+      "url": "https://mcp.typeui.sh/mcp",
+      "serverUrl": "https://mcp.typeui.sh/mcp"
+    }
+  }
+}

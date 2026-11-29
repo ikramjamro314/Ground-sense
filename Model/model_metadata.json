@@ -1,0 +1,30 @@
+{
+  "model_name": "Random Forest",
+  "task": "water_quality_classification",
+  "target_column": "Water Quality",
+  "feature_order": [
+    "pH",
+    "TDS (mg/L)",
+    "Temp (\u00b0C)"
+  ],
+  "classes": [
+    "Marginal",
+    "Suitable",
+    "Unsuitable"
+  ],
+  "model_file": "water_quality_model.pkl",
+  "test_metrics": {
+    "Model": "Random Forest",
+    "Accuracy": 0.98,
+    "Balanced Accuracy": 0.9682539682539683,
+    "Macro Precision": 0.9833333333333334,
+    "Macro Recall": 0.9682539682539683,
+    "Macro F1": 0.9747863247863249,
+    "Weighted F1": 0.9797564102564102
+  },
+  "random_state": 42,
+  "test_size": 0.2,
+  "python_version": "3.12.13",
+  "sklearn_version": "1.9.0",
+  "note": "GPS/Zone/location logic is excluded from model inputs and handled separately by the application."
+}

@@ -1,0 +1,1 @@
+{"flutter":{"platforms":{"android":{"default":{"projectId":"ground-sense","appId":"1:786272307694:android:bdc859c27d9236526666ff","fileOutput":"android/app/google-services.json"}},"dart":{"lib/firebase_options.dart":{"projectId":"ground-sense","configurations":{"android":"1:786272307694:android:bdc859c27d9236526666ff","ios":"1:786272307694:ios:c83fd33a105bbbe06666ff"}}}}}}
