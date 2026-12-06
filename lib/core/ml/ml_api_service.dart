@@ -12,9 +12,8 @@ class MlApiService {
   /// - `http://10.0.2.2:8000` on Android emulator
   /// - `http://localhost:8000` on Windows desktop / iOS simulator / Web
   /// - Can be replaced with your deployed Vercel/Render URL (e.g. `https://groundsense-ml-api.vercel.app`)
-  static String baseUrl = (!kIsWeb && defaultTargetPlatform == TargetPlatform.android)
-      ? 'http://10.0.2.2:8000'
-      : 'http://localhost:8000';
+  /// Live deployed Vercel ML REST API URL
+  static String baseUrl = 'https://ground-sense-ml-api.vercel.app';
 
   /// Call the Python backend's `POST /predict` endpoint
   static Future<MlPredictionResult?> predictRemote({
